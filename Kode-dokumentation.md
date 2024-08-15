@@ -14,6 +14,8 @@
     Identificerer den seneste liste til visning.
 
     kald kalender fra todo list
+     kald  data fra create new todo page TWO
+    kald data fra headeren
 
 # Intet data fundet / (Error)
 
@@ -72,7 +74,7 @@ PAGE TWO  CREATE NEW LIST
     lav en text boks til at notere din todo og data sendes
 
 # kalender/ ur
-    henta data med kalender og klokkeslet og vis en månedes kalender 
+    hent data med kalender og klokkeslet og vis en månedes kalender 
     der skal kunne vælges den dato og tids punkt man skal huske sin todo
     lav en knappe der gemmer den valgte todo og sender data
     
