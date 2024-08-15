@@ -13,12 +13,14 @@
     Sorterer dataene for at arbejde med lister.
     Identificerer den seneste liste til visning.
 
-# Intet data fundet
+    kald kalender fra todo list
+
+# Intet data fundet / (Error)
 
    vis hvor der ikke modtages data.
 
 # searchbar
-   hent data der er skrevt ind i todo listen
+
    byg searchbaren (searchBar)
 
 #calender
@@ -67,11 +69,19 @@ PAGE TWO  CREATE NEW LIST
 
 
 # text new todo ( newTodo)
-    lav en text boks til at notere din todo 
+    lav en text boks til at notere din todo og data sendes
 
-# kalender
+# kalender/ ur
     henta data med kalender og klokkeslet og vis en månedes kalender 
     der skal kunne vælges den dato og tids punkt man skal huske sin todo
     lav en knappe der gemmer den valgte todo og sender data
     
     
+# Footer
+ Byg footeren 
+   henta data der er checkt i checkbox
+   Hent og vis ikonerne, der skal vises i footeren.
+    der skal laves 
+    -en home knap der går tilbage til forsiden (homeButton)
+    - en plus sknap der sender dig til siden for at lave en ny todo liste plaseres i midten (createNew)
+    - en skraldespand der bruges til at slette de valget i checkBox der skal slettes (deleteButton)
